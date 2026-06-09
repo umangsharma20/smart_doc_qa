@@ -293,7 +293,7 @@ README.md
 # 1. Clone Repository
 
 ```bash
-git clone https://github.com/mohammadserajansari/smart_doc_qa.git
+git clone https://github.com/umangsharma20/smart_doc_qa.git
 
 cd smart_doc_qa
 ```
